@@ -1,3 +1,1 @@
-# Spectral_MoE
-
-Code is coming soon...
+# Spectral Mixture-of-Experts for Continual Learning
